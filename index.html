@@ -22,18 +22,8 @@
       --shadow-sm: 0 4px 16px -2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
       --shadow-md: 0 14px 30px -6px rgba(79, 70, 229, 0.12), 0 4px 10px -2px rgba(15, 23, 42, 0.05);
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    html { scroll-behavior: smooth; }
     body {
       background-color: var(--bg);
       background-image:
@@ -43,12 +33,11 @@
       line-height: 1.6;
       min-height: 100vh;
     }
-
     header {
       background: rgba(255, 255, 255, 0.86);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(226, 232, 40, 0.85);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
       padding: 0.95rem 5%;
       display: flex;
       justify-content: space-between;
@@ -59,7 +48,6 @@
       flex-wrap: wrap;
       gap: 0.75rem;
     }
-
     .logo {
       font-size: 1.35rem;
       font-weight: 800;
@@ -72,7 +60,6 @@
       align-items: center;
       gap: 0.45rem;
     }
-
     .logo::before {
       content: "";
       width: 10px;
@@ -82,61 +69,13 @@
       display: inline-block;
       box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.16);
     }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      align-items: center;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #334155;
-      font-weight: 600;
-      font-size: 0.86rem;
-      padding: 0.4rem 0.75rem;
-      border-radius: 8px;
-      transition: all 0.2s ease;
-    }
-
-    nav a:hover {
-      color: var(--primary);
-      background: var(--primary-soft);
-    }
-
-    .hero {
-      text-align: center;
-      padding: 2.8rem 1.5rem 1.4rem;
-      max-width: 820px;
-      margin: auto;
-    }
-
-    .hero h1 {
-      font-size: clamp(1.75rem, 3.6vw, 2.5rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-      margin-bottom: 0.65rem;
-      color: #0f172a;
-    }
-
-    .hero p {
-      color: var(--muted);
-      font-size: 1.02rem;
-      max-width: 620px;
-      margin: auto;
-    }
-
-    .container {
-      max-width: 1160px;
-      margin: 1.5rem auto 2.5rem;
-      padding: 0 1.2rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
-      gap: 1.5rem;
-    }
-
+    nav { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+    nav a { text-decoration: none; color: #334155; font-weight: 600; font-size: 0.86rem; padding: 0.4rem 0.75rem; border-radius: 8px; transition: all 0.2s ease; }
+    nav a:hover { color: var(--primary); background: var(--primary-soft); }
+    .hero { text-align: center; padding: 2.8rem 1.5rem 1.4rem; max-width: 820px; margin: auto; }
+    .hero h1 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 0.65rem; color: #0f172a; }
+    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 620px; margin: auto; }
+    .container { max-width: 1160px; margin: 1.5rem auto 2.5rem; padding: 0 1.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 1.5rem; }
     .tool-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -148,46 +87,12 @@
       justify-content: space-between;
       transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     }
-
-    .tool-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-      border-color: #c7d2fe;
-    }
-
-    .tool-card h2 {
-      font-size: 1.14rem;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      margin-bottom: 0.32rem;
-      color: #0f172a;
-    }
-
-    .tool-card p.desc {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin-bottom: 1.05rem;
-    }
-
-    .hint {
-      margin-top: 0.55rem;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    label {
-      display: block;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: #334155;
-      margin-bottom: 0.35rem;
-    }
-
-    input[type="date"],
-    input[type="number"],
-    input[type="text"],
-    select,
-    textarea {
+    .tool-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: #c7d2fe; }
+    .tool-card h2 { font-size: 1.14rem; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 0.32rem; color: #0f172a; }
+    .tool-card p.desc { font-size: 0.86rem; color: var(--muted); margin-bottom: 1.05rem; }
+    .hint { margin-top: 0.55rem; font-size: 0.78rem; color: var(--muted); }
+    label { display: block; font-size: 0.82rem; font-weight: 600; color: #334155; margin-bottom: 0.35rem; }
+    input[type="date"], input[type="number"], input[type="text"], select, textarea {
       width: 100%;
       padding: 0.65rem 0.85rem;
       border: 1px solid #cbd5e1;
@@ -199,28 +104,9 @@
       color: var(--text);
       transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
     }
-
-    input:focus,
-    select:focus,
-    textarea:focus {
-      background: #ffffff;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
-    }
-
-    .two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.65rem;
-    }
-
-    .currency-row {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      gap: 0.5rem;
-      align-items: center;
-    }
-
+    input:focus, select:focus, textarea:focus { background: #ffffff; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; }
+    .currency-row { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0.5rem; align-items: center; }
     .swap-btn {
       width: auto;
       padding: 0.6rem 0.78rem;
@@ -233,11 +119,7 @@
       border-radius: 10px;
       box-shadow: none !important;
     }
-
-    .swap-btn:hover {
-      background: #e0e7ff !important;
-    }
-
+    .swap-btn:hover { background: #e0e7ff !important; }
     button {
       background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
       color: #ffffff;
@@ -252,16 +134,8 @@
       box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
       transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
     }
-
-    button:hover {
-      filter: brightness(1.04);
-      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
-    }
-
-    button:active {
-      transform: scale(0.985);
-    }
-
+    button:hover { filter: brightness(1.04); box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3); }
+    button:active { transform: scale(0.985); }
     .result-box {
       margin-top: 0.9rem;
       padding: 0.82rem 0.9rem;
@@ -274,236 +148,43 @@
       min-height: 46px;
       word-break: break-word;
     }
-
-    .rate-note {
-      font-size: 0.76rem;
-      color: #475569;
-      margin-top: 0.32rem;
-      font-weight: 500;
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.55rem;
-      margin-top: 0.35rem;
-    }
-
-    .stat-item {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      padding: 0.65rem 0.45rem;
-      border-radius: 10px;
-      text-align: center;
-    }
-
-    .stat-item span {
-      display: block;
-      font-size: 1.18rem;
-      font-weight: 800;
-      color: var(--primary);
-    }
-
-    .stat-item small {
-      color: var(--muted);
-      font-size: 0.75rem;
-      font-weight: 500;
-    }
-
-    .checkbox-row {
-      display: flex;
-      gap: 1.1rem;
-      margin-bottom: 0.8rem;
-      font-size: 0.85rem;
-    }
-
-    .checkbox-row label {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      margin-bottom: 0;
-      cursor: pointer;
-    }
-
-    .qr-preview {
-      margin-top: 0.9rem;
-      text-align: center;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.8rem;
-      min-height: 64px;
-    }
-
-    .qr-preview img {
-      max-width: 145px;
-      height: auto;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
-    }
-
-    .ai-section {
-      max-width: 1136px;
-      margin: 1rem auto 2.2rem;
-      padding: 1.75rem;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .ai-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-bottom: 0.65rem;
-    }
-
-    .ai-header h2 {
-      color: #0f172a;
-      font-size: 1.32rem;
-      font-weight: 700;
-    }
-
-    .badge {
-      background: #ccfbf1;
-      color: #0f766e;
-      padding: 0.28rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.76rem;
-      font-weight: 700;
-    }
-
-    .quick-prompts {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 0.95rem;
-    }
-
-    .chip-btn {
-      width: auto;
-      background: #f8fafc;
-      color: #334155;
-      border: 1px solid #cbd5e1;
-      padding: 0.42rem 0.85rem;
-      font-size: 0.8rem;
-      border-radius: 999px;
-      font-weight: 600;
-      box-shadow: none;
-    }
-
-    .chip-btn:hover {
-      background: #eef2ff;
-      color: var(--primary);
-      border-color: #a5b4fc;
-      box-shadow: none;
-    }
-
-    .ai-chat-box {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem;
-      min-height: 145px;
-      max-height: 290px;
-      overflow-y: auto;
-      margin-bottom: 0.9rem;
-    }
-
-    .msg {
-      margin-bottom: 0.75rem;
-      padding: 0.68rem 0.9rem;
-      border-radius: 12px;
-      font-size: 0.9rem;
-      white-space: pre-line;
-    }
-
-    .msg-user {
-      background: linear-gradient(135deg, var(--primary) 0%, #3b82f6 100%);
-      color: #ffffff;
-      margin-left: 14%;
-    }
-
-    .msg-ai {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      color: var(--text);
-      margin-right: 14%;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    }
-
-    .ai-input-row {
-      display: flex;
-      gap: 0.6rem;
-    }
-
-    .ai-input-row input {
-      margin-bottom: 0;
-      flex: 1;
-    }
-
-    .ai-input-row button {
-      width: auto;
-      padding: 0.68rem 1.35rem;
-      background: linear-gradient(135deg, var(--accent) 0%, #0f766e 100%);
-      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.22);
-    }
-
-    .ai-input-row button:hover {
-      box-shadow: 0 6px 16px rgba(13, 148, 136, 0.3);
-    }
-
-    .info-grid {
-      max-width: 1136px;
-      margin: 1rem auto 2.5rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.3rem;
-      padding: 0 0.2rem;
-    }
-
-    .info-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.35rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .info-box h3 {
-      font-size: 1.04rem;
-      font-weight: 700;
-      margin-bottom: 0.45rem;
-      color: var(--text);
-    }
-
-    .info-box p {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      border-top: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    footer a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-      margin: 0 0.45rem;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
+    .rate-note { font-size: 0.76rem; color: #475569; margin-top: 0.32rem; font-weight: 500; }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.55rem; margin-top: 0.35rem; }
+    .stat-item { background: #f8fafc; border: 1px solid var(--border); padding: 0.65rem 0.45rem; border-radius: 10px; text-align: center; }
+    .stat-item span { display: block; font-size: 1.18rem; font-weight: 800; color: var(--primary); }
+    .stat-item small { color: var(--muted); font-size: 0.75rem; font-weight: 500; }
+    .checkbox-row { display: flex; gap: 1.1rem; margin-bottom: 0.8rem; font-size: 0.85rem; }
+    .checkbox-row label { display: inline-flex; align-items: center; gap: 0.35rem; margin-bottom: 0; cursor: pointer; }
+    .qr-preview { margin-top: 0.9rem; text-align: center; background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem; min-height: 64px; }
+    .qr-preview img { max-width: 145px; height: auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08); }
+    .ai-section { max-width: 1136px; margin: 1rem auto 2.2rem; padding: 1.75rem; background: var(--card); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow-sm); }
+    .ai-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 0.65rem; }
+    .ai-header h2 { color: #0f172a; font-size: 1.32rem; font-weight: 700; }
+    .badge { background: #ccfbf1; color: #0f766e; padding: 0.28rem 0.75rem; border-radius: 999px; font-size: 0.76rem; font-weight: 700; }
+    .quick-prompts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.95rem; }
+    .chip-btn { width: auto; background: #f8fafc; color: #334155; border: 1px solid #cbd5e1; padding: 0.42rem 0.85rem; font-size: 0.8rem; border-radius: 999px; font-weight: 600; box-shadow: none; }
+    .chip-btn:hover { background: #eef2ff; color: var(--primary); border-color: #a5b4fc; box-shadow: none; }
+    .ai-chat-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 1rem; min-height: 145px; max-height: 290px; overflow-y: auto; margin-bottom: 0.9rem; }
+    .msg { margin-bottom: 0.75rem; padding: 0.68rem 0.9rem; border-radius: 12px; font-size: 0.9rem; white-space: pre-line; }
+    .msg-user { background: linear-gradient(135deg, var(--primary) 0%, #3b82f6 100%); color: #ffffff; margin-left: 14%; }
+    .msg-ai { background: #ffffff; border: 1px solid var(--border); color: var(--text); margin-right: 14%; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04); }
+    .ai-input-row { display: flex; gap: 0.6rem; }
+    .ai-input-row input { margin-bottom: 0; flex: 1; }
+    .ai-input-row button { width: auto; padding: 0.68rem 1.35rem; background: linear-gradient(135deg, var(--accent) 0%, #0f766e 100%); box-shadow: 0 4px 12px rgba(13, 148, 136, 0.22); }
+    .ai-input-row button:hover { box-shadow: 0 6px 16px rgba(13, 148, 136, 0.3); }
+    .guide-section h2 { font-size: 1.4rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem; }
+    .guide-section h3 { font-size: 1.08rem; font-weight: 700; color: #0f172a; margin: 1.2rem 0 0.45rem; }
+    .guide-section p, .guide-section li { font-size: 0.94rem; color: #475569; line-height: 1.75; }
+    .guide-section p { margin-bottom: 0.85rem; }
+    .guide-section ul { padding-left: 1.35rem; margin-bottom: 1rem; }
+    .guide-section li { margin-bottom: 0.45rem; }
+    .info-grid { max-width: 1136px; margin: 1rem auto 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.3rem; padding: 0 0.2rem; }
+    .info-box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.35rem; box-shadow: var(--shadow-sm); }
+    .info-box h3 { font-size: 1.04rem; font-weight: 700; margin-bottom: 0.45rem; color: var(--text); }
+    .info-box p { font-size: 0.88rem; color: var(--muted); }
+    footer { text-align: center; padding: 2rem 1rem; border-top: 1px solid var(--border); background: #ffffff; color: var(--muted); font-size: 0.88rem; }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; margin: 0 0.45rem; }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -515,6 +196,7 @@
       <a href="#currency-tool">Currency</a>
       <a href="#qr-tool">QR Generator</a>
       <a href="#ai-assistant">AI Info</a>
+      <a href="#tools-guide">Guides &amp; FAQs</a>
       <a href="#legal-info">About &amp; Privacy</a>
     </nav>
   </header>
@@ -730,10 +412,9 @@
     <div class="tool-card" id="case-tool">
       <div>
         <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem;">
-            <h2>11. Text Case Converter</h2>
-            <a href="text-case-converter.html" style="font-size: 0.78rem; font-weight: 700; color: var(--primary); text-decoration: none; white-space: nowrap; background: var(--primary-soft); padding: 0.25rem 0.55rem; border-radius: 6px;">Open Full Tool Page &rarr;</a>
-          </div>
-       
+          <h2>11. Text Case Converter</h2>
+          <a href="text-case-converter.html" style="font-size: 0.78rem; font-weight: 700; color: var(--primary); text-decoration: none; white-space: nowrap; background: var(--primary-soft); padding: 0.25rem 0.55rem; border-radius: 6px;">Open Full Tool Page &rarr;</a>
+        </div>
         <p class="desc">Convert text between UPPERCASE, lowercase, and Title Case in one click.</p>
         <label for="case-input">Enter Your Text:</label>
         <textarea id="case-input" rows="3" placeholder="Type or paste text here..."></textarea>
@@ -758,22 +439,64 @@
     <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 0.75rem;">
       Ask general questions, quick math expressions (e.g., <code>4500 * 0.15</code>), or guidance about any tool above.
     </p>
-
     <div class="quick-prompts">
       <button type="button" class="chip-btn" onclick="askQuick('How do currency exchange rates work?')">How exchange rates work?</button>
       <button type="button" class="chip-btn" onclick="askQuick('What is a healthy BMI range?')">Healthy BMI range</button>
       <button type="button" class="chip-btn" onclick="askQuick('Tips for creating a strong password')">Strong password tips</button>
       <button type="button" class="chip-btn" onclick="askQuick('List all 11 tools on this website')">All available tools</button>
     </div>
-
     <div class="ai-chat-box" id="ai-chat">
       <div class="msg msg-ai">Hello! Ask me a question, type a math calculation, or select a topic above.</div>
     </div>
-
     <div class="ai-input-row">
       <input type="text" id="ai-question" placeholder="Type your question or math formula here..." onkeydown="if(event.key==='Enter') sendAIQuestion()" />
       <button type="button" onclick="sendAIQuestion()">Ask AI</button>
     </div>
+  </section>
+
+  <section class="ai-section guide-section" id="tools-guide">
+    <h2>Complete Guide to Using QuickTools Hub Calculators &amp; Utilities</h2>
+    <p>
+      QuickTools Hub is designed to simplify everyday math, financial estimation, content editing, and digital security tasks inside a single, fast-loading browser workspace. Whether you are a student checking assignment word counts, a shopper calculating seasonal sale discounts, a traveler comparing international exchange rates, or a professional generating secure credentials, having reliable browser utilities saves time and prevents manual calculation mistakes. Unlike cluttered apps that require sign-ups or paid subscriptions, every calculator and converter on this platform works instantaneously on desktop and mobile devices.
+    </p>
+
+    <h3>Financial Planning: Currency, Percentage &amp; Loan EMI Calculations</h3>
+    <p>
+      Making smart financial decisions requires accurate numbers before you commit to a purchase, transfer, or installment plan. Our <strong>Worldwide Currency Converter</strong> retrieves live mid-market reference rates for major global currencies including USD, PKR, SAR, AED, EUR, and GBP. Keep in mind that banks and remittance services often apply a small conversion spread above mid-market rates, so using a live calculator helps you benchmark fair pricing before exchanging money.
+    </p>
+    <p>
+      Similarly, the <strong>Loan / Monthly EMI Calculator</strong> uses the standard reducing-balance amortization formula to estimate your monthly installment and total payable amount based on principal, annual interest rate, and tenure in months. Comparing different tenures—such as 12 months versus 24 months—reveals how longer repayment periods lower monthly installments while increasing total interest cost. For everyday retail shopping, tax estimates, and exam grading, the <strong>Percentage &amp; Discount Calculator</strong> instantly shows both the exact percentage value and the final discounted price.
+    </p>
+
+    <h3>Health, Writing Productivity &amp; Online Security Best Practices</h3>
+    <p>
+      Beyond finance, daily digital workflows benefit from quick checks and clean formatting. Follow these practical guidelines to get the most accurate results from our remaining utilities:
+    </p>
+    <ul>
+      <li><strong>BMI &amp; Fitness Awareness:</strong> Body Mass Index divides weight in kilograms by height in meters squared. While a range of 18.5 to 24.9 is generally classified as healthy for adults, BMI is a screening indicator and does not measure muscle mass versus body fat.</li>
+      <li><strong>Strong Password Hygiene:</strong> Modern brute-force attacks can crack short or dictionary-based passwords quickly. Always generate passwords of at least 14 to 16 characters combining uppercase letters, lowercase letters, digits, and symbols, and never reuse one password across multiple sites.</li>
+      <li><strong>Writing &amp; Case Formatting:</strong> Bloggers, students, and social media managers can track word, character, and sentence limits with the real-time Word Counter and fix accidental Caps Lock mistakes instantly using the Text Case Converter.</li>
+      <li><strong>Exact Age &amp; Unit Conversions:</strong> Calculate exact years, months, and days for official documents, school admissions, or milestone tracking, and convert seamlessly between kilometers, miles, kilograms, pounds, Celsius, and Fahrenheit.</li>
+      <li><strong>Instant QR Code Sharing:</strong> Create scannable QR codes for business websites, Wi-Fi details, restaurant menus, or contact links in seconds without watermarks or expiration dates.</li>
+    </ul>
+
+    <h3>Frequently Asked Questions (FAQs)</h3>
+    <p>
+      <strong>1. Are QuickTools Hub calculators free to use?</strong><br />
+      Yes. Every calculator, converter, and generator on QuickTools Hub is 100% free with unlimited usage and no account registration required.
+    </p>
+    <p>
+      <strong>2. Is my personal data or text saved on your servers?</strong><br />
+      No. All calculations—including passwords, age dates, BMI numbers, and word counts—run locally inside your web browser, ensuring full privacy.
+    </p>
+    <p>
+      <strong>3. How often are currency exchange rates updated?</strong><br />
+      Our currency converter automatically fetches updated market reference rates whenever you open the page, with built-in fallback rates if your internet connection is slow.
+    </p>
+    <p style="margin-bottom: 0;">
+      <strong>4. Can I access dedicated guides for each individual tool?</strong><br />
+      Yes. Click the "Open Full Tool Page" button at the top right of any tool card to open its dedicated page with detailed instructions, examples, and tips.
+    </p>
   </section>
 
   <section class="info-grid" id="legal-info">
